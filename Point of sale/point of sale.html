@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KruisKoffie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <img src="./img/cb.png" alt="" id="icon"></img>
+    <h1 id="Heading">KruisKoffie Order System</h1>
+    <label class="dropdown-lbl">Select Table: </label>
+    <select name="tables" id="tables">
+        <option value="Table 1">Table 1</option>
+        <option value="Table 2">Table 2</option>
+        <option value="Table 3">Table 3</option>
+        <option value="Table 4">Table 4</option>
+        <option value="Table 5">Table 5</option>
+        <option value="Table 6">Table 6</option>
+        <option value="Table 7">Table 7</option>
+        <option value="Langtafel A">Langtafel A</option>
+        <option value="Langtafel B">Langtafel B</option>
+        <option value="Langtafel C">Langtafel C</option>
+        <option value="Klein A">Klein A</option>
+        <option value="Klein B">Klein B</option>
+        <option value="Klein C">Klein C</option>
+        <option value="Skaak Tafeltjie">Skaak Tafeltjie</option>
+        <option value="Takeaway 1">Takeaway 1</option>
+        <option value="Takeaway 2">Takeaway 2</option>
+        <option value="Takeaway 3">Takeaway 3</option>
+    </select>
+    
+    <label class="dropdown-lbl">Search: </label> <input type="text" id="search">
+
+    <h2 id="table-order-heading"><span id="table-name">Table 1</span> order: </h2>
+
+    <div class="middle-container">
+        <div id="item-container" class="item-container"></div>
+        <div class="ordered-container" id="ordered-container">
+            <h2>Ordered</h2>
+            <div id="ordered-list">
+                <p>Hello this is what has been orderd</p>
+                <p>It is very cool</p>
+            </div>
+        </div>
+    </div>
+    
+
+    <p class="total">Total: R<span id="total-amount">0.00</span></p>
+
+    <button class="complete-order" onclick="saveOrder()">Complete Order</button>
+    <button class="clear-order" onclick="clearOrder()">Clear Order</button>
+
+    <label for="" class="payment-method">Card</label><input type="radio" name="payment-method" value="Card">
+    <label for="" class="payment-method">Cash</label><input type="radio" name="payment-method" value="Cash">
+
+    <button class="download-sales" onclick="downloadSales()"><img class="icons download" src="./icons/download.svg" alt=""></img>Todays Sales</button>
+    <button class="delete-records" onclick="deleteRecords()"><img class="icons delete" src="./icons/delete.svg" alt=""></img>Delete Records</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

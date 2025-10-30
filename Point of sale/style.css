@@ -1,0 +1,211 @@
+@font-face {
+    font-family: butter-chicken;
+    src: url(./fonts/ButterChicken.otf);
+}
+
+@font-face {
+    font-family: CoffeeBreak;
+    src: url(./fonts/Coffeebreak.ttf);
+}
+
+body {
+    margin: 0;
+    padding: 20px 50px;
+    padding-left: 20px;
+    /* background-image: linear-gradient(to bottom left, #554045, #725c61); */
+    background: url("./img/bg.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    max-height: 100vh;
+}
+
+#icon {
+    height: 50px;
+    float: left;
+    margin-right: 10px;
+}
+
+#Heading {
+    color: white;
+    font-family: butter-chicken;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.dropdown-lbl {
+    font-weight: bold;
+    color: white;
+    font-family: CoffeeBreak;
+}
+
+#tables {
+    font-size: 16px;
+    margin-bottom: 0px;
+    background: white;
+    border: 1px solid white;
+    color: black;
+    border-radius: 0;
+}
+
+#table-order-heading {
+    font-family: sans-serif;
+    color: white;
+    font-size: 24px;
+}
+
+.middle-container {
+    display: flex;
+}
+
+.ordered-container {
+    margin-left: 10px;
+    background-color: #3d2e33;
+    color: white;
+    font-family: sans-serif;
+    padding-top: 5px;
+    height: 350px;
+    width: 350px;
+    overflow-y: scroll;
+}
+
+#ordered-list {
+    display: grid;
+    grid-template-columns: repeat(3, max-content);
+    gap: 25px;
+}
+
+.item-container {
+    display: grid;
+    grid-template-columns: repeat(8, max-content);
+    gap: 5px;
+    height: 330px;
+    overflow-y: scroll;
+    /* font-family: CoffeeBreak; */
+    border: none;
+    padding: 20px;
+    border-radius: 7px;
+    background-color: #3d2e33;
+    color: white;
+    box-shadow: inset 0 0 5px black;
+    font-size: 18px;
+    width: 1055px;
+    overflow-x: hidden;
+}
+
+.add-btn {
+    border-radius: 25%;
+    background: #ff892b;
+    color: black;
+    font-size: 18px;
+    width: 30px;
+    height: 30px;
+    margin-top: -5px;
+    border: none;
+    margin-left: 15px;
+}
+
+.add-btn:hover {
+    border: 2px solid white;
+    color: white;
+}
+
+.remove-btn {
+    border-radius: 25%;
+    background: #2b2024;
+    color: black;
+    font-size: 18px;
+    width: 30px;
+    height: 30px;
+    padding-bottom: 4px;
+    margin-top: -5px;
+    border: none;
+    margin-right: 40px;
+}
+
+.remove-btn:hover {
+    border: 2px solid white;
+    color: white;
+}
+
+.total {
+    font-size: 18px;
+    font-family: sans-serif;
+    color: white;
+}
+
+.quantity-label {
+    margin-left: 35px;
+}
+
+.complete-order {
+    font-size: 20px;
+    background-color: #5e9b41;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    margin: 5px;
+    padding: 2px 5px;
+}
+
+.clear-order {
+    font-size: 20px;
+    background-color: #ff5f55;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    margin: 5px;
+    padding: 2px 5px;
+}
+
+.download-sales {
+    float: right;
+    font-size: 20px;
+    background-color: #ff892b;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    margin: 5px;
+    padding-top: 0px;
+    padding-right: 0px;
+    padding: 2px;
+    overflow: hidden;
+}
+
+.delete-records {
+    float: right;
+    font-size: 20px;
+    background-color: #497cae;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    margin: 5px;
+    padding: 2px 5px;
+    display: inline;
+}
+
+
+.complete-order:hover {
+    background: #37292e;
+    color: white;
+}
+
+
+.icons {
+   vertical-align: middle;
+   float: right;
+   margin-left: 5px;
+}
+
+.download {
+    background-color: #ff9e55;
+}
+
+.delete {
+    background-color: #4f87bd;
+}
+
+.payment-method {
+    font-size: 18px;
+    color: white;
+    font-family: sans-serif;
+}
